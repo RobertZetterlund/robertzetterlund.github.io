@@ -17,11 +17,11 @@ export const Sommarprat = () => {
         <Body>
           {"Created "}
           <a
-            href="https://sommarprat-ui.fly.dev/"
+            href="https://sommarprat.vercel.app/"
             rel="noreferrer"
             target="_blank"
           >
-            sommarprat-ui.fly.dev/
+            sommarprat.vercel.app
           </a>
         </Body>
         <ul>
@@ -33,9 +33,6 @@ export const Sommarprat = () => {
           </li>
           <li>
             <a href="https://tailwindcss.com/">tailwindcss 🧬</a>{" "}
-          </li>
-          <li>
-            <a href="https://fly.io/">fly.io 🪂</a>
           </li>
         </ul>
       </Text>
