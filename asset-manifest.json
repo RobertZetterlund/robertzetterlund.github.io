@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.ba169803.css",
-    "main.js": "/static/js/main.94271217.js",
+    "main.js": "/static/js/main.5c43768f.js",
     "static/js/787.cfd8f164.chunk.js": "/static/js/787.cfd8f164.chunk.js",
     "static/media/roboto-mono-all-400-normal.woff": "/static/media/roboto-mono-all-400-normal.8c12dec86f8b17eac652.woff",
     "static/media/riksdagen.png": "/static/media/riksdagen.b6d571100b72822d6e59.png",
@@ -17,11 +17,11 @@
     "static/media/poker-squares.svg": "/static/media/poker-squares.24f5b333b4c20a4a164023dd9e9fc118.svg",
     "index.html": "/index.html",
     "main.ba169803.css.map": "/static/css/main.ba169803.css.map",
-    "main.94271217.js.map": "/static/js/main.94271217.js.map",
+    "main.5c43768f.js.map": "/static/js/main.5c43768f.js.map",
     "787.cfd8f164.chunk.js.map": "/static/js/787.cfd8f164.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.ba169803.css",
-    "static/js/main.94271217.js"
+    "static/js/main.5c43768f.js"
   ]
 }
